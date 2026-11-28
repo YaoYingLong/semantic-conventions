@@ -1,0 +1,23 @@
+docs/registry/attributes/rocketmq.md
+  s_4f3392c90e228b::t_12e9744f60c9d2 44,46
+model/rocketmq/registry.yaml
+  s_4f3392c90e228b::t_cdc09f8b09386b 74,78
+docs/messaging/rocketmq.md
+  s_4f3392c90e228b::t_12e9744f60c9d2 181,183,329,331,475,477
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.2",
+  "base_commit_sha": "56cfebfe6bec8becc600f1ce658e4a8eba306ba3",
+  "prompts": {},
+  "sessions": {
+    "s_4f3392c90e228b": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a22191-9cfd-71b1-bd2b-598fb1378e3f",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "yaoyinglong <906271196@qq.com>"
+    }
+  }
+}
